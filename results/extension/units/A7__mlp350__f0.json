@@ -1,0 +1,13 @@
+{
+ "n": 141699,
+ "classes_present": 25,
+ "scorable_classes": 21,
+ "accuracy": 0.8146070191038751,
+ "macro_f1_scorable": 0.5976540933277454,
+ "macro_f1_all_present": 0.5020294383953062,
+ "weighted_f1": 0.8090732080643762,
+ "best_epoch": 16,
+ "best_val": 0.6380799437383278,
+ "unit": "A7|mlp350|f0",
+ "minutes": 0.6306329488754272
+}

@@ -1,0 +1,12 @@
+{
+ "n": 101698,
+ "classes_present": 26,
+ "scorable_classes": 24,
+ "accuracy": 0.7021278687879801,
+ "macro_f1_scorable": 0.5598035429238991,
+ "macro_f1_all_present": 0.516741731929753,
+ "weighted_f1": 0.6978265260967842,
+ "n_train": 19845,
+ "unit": "B_probe|E0|pix0.05|d1|f3",
+ "minutes": 0.6713605324427286
+}

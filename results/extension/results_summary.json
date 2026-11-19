@@ -1,0 +1,91 @@
+{
+  "pending_units": [],
+  "hours_used": 3.6972756703032386,
+  "decisions": {
+    "R1_mae_ft_at_1pct": {
+      "vs_mlp": {
+        "mean_delta": 0.016401768336367084,
+        "sd_delta": 0.020315157060905076,
+        "wins": 4,
+        "folds": 5,
+        "pass": true
+      },
+      "vs_random_transformer": {
+        "mean_delta": 0.02187629894288835,
+        "sd_delta": 0.018375250036042057,
+        "wins": 4,
+        "folds": 5,
+        "pass": true
+      },
+      "pass": true
+    },
+    "R1_E2_at_1pct": {
+      "vs_mlp": {
+        "mean_delta": -0.11376063315303217,
+        "sd_delta": 0.01638223797150059,
+        "wins": 0,
+        "folds": 5,
+        "pass": false
+      },
+      "vs_random_transformer": {
+        "mean_delta": -0.10828610254651092,
+        "sd_delta": 0.013034247894214535,
+        "wins": 0,
+        "folds": 5,
+        "pass": false
+      },
+      "pass": false
+    },
+    "R1_mae_ft_at_5pct": {
+      "vs_mlp": {
+        "mean_delta": -0.00783014344372437,
+        "sd_delta": 0.027818668634165235,
+        "wins": 1,
+        "folds": 5,
+        "pass": false
+      },
+      "vs_random_transformer": {
+        "mean_delta": 0.0011190743234476442,
+        "sd_delta": 0.018295800293874558,
+        "wins": 2,
+        "folds": 5,
+        "pass": false
+      },
+      "pass": false
+    },
+    "R1_E2_at_5pct": {
+      "vs_mlp": {
+        "mean_delta": -0.14136250803519348,
+        "sd_delta": 0.0167859624973544,
+        "wins": 0,
+        "folds": 5,
+        "pass": false
+      },
+      "vs_random_transformer": {
+        "mean_delta": -0.13241329026802146,
+        "sd_delta": 0.013993590961472551,
+        "wins": 0,
+        "folds": 5,
+        "pass": false
+      },
+      "pass": false
+    },
+    "R1_low_label_benefit": true,
+    "R4_mae_beats_raw": {
+      "comparison": "E2 \u2212 E0",
+      "mean_delta": -0.07622014602693497,
+      "sd_delta": 0.03680942426224504,
+      "wins": 0,
+      "folds": 5,
+      "pass": false
+    },
+    "R4b_random_vs_raw": {
+      "comparison": "E1 \u2212 E0",
+      "mean_delta": -0.1097877899616249,
+      "sd_delta": 0.043800997627156696,
+      "wins": 0,
+      "folds": 5,
+      "pass": false
+    }
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "status": "COMPLETE",
+  "selected_variant": {
+    "name": "all_layerwise_strong_anchor",
+    "unfreeze_blocks": -1,
+    "upper_encoder_lr": 3e-05,
+    "lower_encoder_lr": 1e-05,
+    "l2sp_lambda": 0.0001,
+    "feature_anchor_lambda": 0.05
+  },
+  "primary_metric": "outer held-out-scene macro-F1 over fold-scorable classes",
+  "n_paired_runs": 15,
+  "mean_mae_macro_f1": 0.6131393937311009,
+  "mean_mae_weighted_f1": 0.8021405270510128,
+  "mean_mae_minus_exact_random_macro_f1": 0.003621371106256399,
+  "mae_paired_wins": 12,
+  "development_control_target": 0.6350457728956023,
+  "beats_both_completed_supervised_controls": false,
+  "does_not_degrade_original_mae_macro": false,
+  "does_not_degrade_original_mae_weighted": false,
+  "representation_cosine_diagnostic_pass": false,
+  "hm4_used": false,
+  "pretraining_advantage_retained": true,
+  "approved_student_for_teacher_msa": false,
+  "next_action": "Do not replace the verified Week 3C checkpoint. Use the original MAE as the teacher-MSA student initialization or revise the supervised preservation loss."
+}

@@ -1,0 +1,50 @@
+{
+  "created_utc": "2026-10-09T06:09:36.429306+00:00",
+  "python": "3.13.15 (main, Aug  6 2026, 11:06:22) [GCC 13.3.0]",
+  "platform": "Linux-6.18.48+-x86_64-with-glibc2.39",
+  "torch": "2.11.0+cu128",
+  "cuda": true,
+  "gpus": 2,
+  "config": {
+    "data_dir": "/kaggle/input/datasets/chintavishnuv/crism-fetch",
+    "week1_2_dir": "/kaggle/input/datasets/chintavishnuv/2-mlp-trans/crism_week1_2",
+    "week3c_dir": "/kaggle/input/datasets/chintavishnuv/msa-week3/crism_week3c_leakage_safe_mae",
+    "week4_dir": "/kaggle/input/datasets/chintavishnuv/2crism-week4/crism_week4_finetuning",
+    "week5a_dir": null,
+    "search_root": "/kaggle/input",
+    "output_dir": "/kaggle/working/crism_final_locked_hm4",
+    "folds": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "week5a_seeds": [
+      20261201,
+      20261218,
+      20261304
+    ],
+    "n_bands": 350,
+    "detector_gap": 248,
+    "d_model": 128,
+    "encoder_layers": 3,
+    "decoder_layers": 2,
+    "heads": 8,
+    "eval_batch_size": 4096,
+    "num_workers": 2,
+    "use_data_parallel": true,
+    "expected_hm4_scenes": 3,
+    "expected_hm4_rows": 18531,
+    "seed": 20270107
+  },
+  "paths": {
+    "raw": "/kaggle/input/datasets/chintavishnuv/crism-fetch/labeled_labels_raw_id.npy",
+    "images": "/kaggle/input/datasets/chintavishnuv/crism-fetch/labeled_image_ids.npy",
+    "waves": "/kaggle/input/datasets/chintavishnuv/crism-fetch/wavelengths_um.npy",
+    "splits": "/kaggle/input/datasets/chintavishnuv/2-mlp-trans/crism_week1_2/frozen_splits_v1.npz",
+    "features": "/kaggle/input/datasets/chintavishnuv/msa-week3/crism_week3c_leakage_safe_mae/labeled_raw_derivative.npy"
+  },
+  "week4_root": "/kaggle/input/datasets/chintavishnuv/2crism-week4/crism_week4_finetuning",
+  "week5a_root": "/kaggle/input/datasets/chintavishnuv/crism-5a/crism_week5a_teacher_guided_msa"
+}

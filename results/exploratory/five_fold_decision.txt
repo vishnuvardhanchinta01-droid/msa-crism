@@ -1,0 +1,15 @@
+{
+  "mean_deltas": {
+    "mlp": {
+      "macro_delta": -0.06550834389932336,
+      "weighted_delta": -0.035100627315793685
+    },
+    "random_transformer": {
+      "macro_delta": -0.06726722549615086,
+      "weighted_delta": -0.05271046525219301
+    }
+  },
+  "fold_wins_both_metrics_vs_random_transformer": 0,
+  "ready_for_locked_hm4": false,
+  "note": "Exploratory development folds only. HM4 was not scored."
+}

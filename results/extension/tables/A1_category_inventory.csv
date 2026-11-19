@@ -1,0 +1,39 @@
+model_id,raw_id,name,toolkit_train_merge_to,development_pixels,development_scenes,hm4_pixels
+0,1,CO2 Ice,CO2 Ice,17297,1,0
+1,2,H2O Ice,H2O Ice,5947,2,0
+2,3,Gypsum,Gypsum,32163,2,0
+3,4,Ferric Hydroxysulfate,Ferric Hydroxysulfate,1195,1,0
+4,5,Hematite,Hematite,666,1,0
+5,6,Nontronite,Nontronite,77306,13,250
+6,7,Saponite,Saponite,109709,16,1226
+7,8,Prehnite,Prehnite,7715,6,0
+8,9,Jarosite,Jarosite,12772,16,361
+9,10,Serpentine,Serpentine,1893,1,0
+10,11,Alunite,Alunite,10313,17,0
+11,12,Akaganeite,Akaganeite,407,2,412
+12,13,Ca/Fe CO3,Ca/Fe CO3,7537,5,576
+13,14,Beidellite,Beidellite,311,4,0
+14,15,Kaolinite,Kaolinite,4977,5,0
+15,16,Bassanite,Bassanite,130,1,0
+16,17,Epidote,Epidote,189,1,0
+17,18,Montmorillonite,Montmorillonite,8215,11,566
+18,19,Rosenite,Rosenite,35425,7,0
+19,20,Mg Cl salt,Mg Cl salt,12250,7,0
+20,21,Halloysite,Kaolinite,35578,12,0
+21,23,Illite/Muscovite,Illite/Muscovite,3801,7,3228
+22,24,Margarite,Illite/Muscovite,1008,6,576
+23,25,Analcime,Analcime,1308,4,0
+24,26,Monohydrated sulfate,Monohydrated sulfate,26441,8,0
+25,27,Opal 1,Opal 1,21308,2,0
+26,28,Opal 2,Opal 1,638,3,0
+27,29,Iron Oxide Silicate Sulfate,Iron Oxide Silicate Sulfate,10559,1,0
+28,30,MgCO3,MgCO3,29148,9,8313
+29,31,Chlorite,Chlorite,39242,4,0
+30,32,Clinochlore,Chlorite,15670,4,3023
+31,33,Low Ca Pyroxene,Low Ca Pyroxene,32130,3,0
+32,34,Olivine Forsterite,Olivine Forsterite,80,2,0
+33,35,High Ca Pyroxene,High Ca Pyroxene,849,2,0
+34,36,Olivine Fayalite,Olivine Forsterite,2098,4,0
+35,37,Chloride,Chloride,1262,1,0
+36,38,Artifact,Artifact,509,1,0
+37,39,Neutral,Neutral,5814,24,0

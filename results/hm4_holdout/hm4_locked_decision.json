@@ -1,0 +1,20 @@
+{
+  "status": "COMPLETE",
+  "protocol": "first locked evaluation on three sealed HM4 scenes",
+  "split_sha256": "0a75816acad590072e4928d1ed14040e7b5ec63e41d52ecfdeaf8462ba7070cd",
+  "hm4_scene_ids": [
+    21,
+    65,
+    69
+  ],
+  "hm4_rows": 18531,
+  "checkpoint_aggregation": "equal-weight mean of softmax probabilities",
+  "hm4_used_for_model_seed_weight_threshold_or_hyperparameter_selection": false,
+  "primary_metric": "macro_f1_scorable",
+  "teacher_macro_gain_over_matched_no_teacher": -0.004115676067007246,
+  "teacher_weighted_gain_over_matched_no_teacher": -0.0029984822953054158,
+  "teacher_beats_mlp_on_macro_and_weighted": false,
+  "teacher_beats_random_transformer_on_macro_and_weighted": false,
+  "verdict": "HM4_SUPERIORITY_NOT_SUPPORTED",
+  "interpretation": "Teacher-guided MSA does not improve the matched no-teacher MAE on both F1 metrics, so final-performance superiority is not supported on HM4."
+}

@@ -1,0 +1,11 @@
+{
+  "screen_folds": [
+    0,
+    2
+  ],
+  "mean_macro_gain_cross_scene_minus_replay": -0.0020117203786131355,
+  "mean_weighted_gain_cross_scene_minus_replay": 0.005828442427971758,
+  "reconstruction_retained_within_15_percent_each_fold": true,
+  "proceed_to_final": false,
+  "note": "Inner-validation screen only; no outer-fold labels scored."
+}

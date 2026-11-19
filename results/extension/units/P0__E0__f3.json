@@ -1,0 +1,11 @@
+{
+ "n": 101698,
+ "classes_present": 26,
+ "scorable_classes": 24,
+ "accuracy": 0.68751597868198,
+ "macro_f1_scorable": 0.55549982779182,
+ "macro_f1_all_present": 0.5127690718078338,
+ "weighted_f1": 0.6867334090079054,
+ "unit": "P0|E0|f3",
+ "minutes": 3.9723177353541055
+}

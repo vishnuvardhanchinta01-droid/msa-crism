@@ -1,0 +1,78 @@
+image_id,scene_name,partition,labelled_pixels,bland_pixels,categories
+1,027E2,fold 2,1889,1000,Jarosite; Neutral
+2,0285A,fold 1,7803,1000,Jarosite; Montmorillonite; Neutral; Nontronite
+3,02885,fold 0,6117,1000,Gypsum; H2O Ice
+4,02FC5,fold 3,3688,1000,Clinochlore; Illite/Muscovite; Margarite; Prehnite
+5,03BFB,fold 4,4270,1000,Alunite; Montmorillonite; Nontronite
+6,03E12,fold 0,10380,1000,MgCO3; Neutral; Olivine Fayalite; Saponite
+7,03FB9,fold 2,4046,1000,Beidellite; MgCO3; Saponite
+8,043EC,fold 1,202,1000,Montmorillonite; Nontronite
+9,0454E,fold 0,14085,1000,Clinochlore; Illite/Muscovite; Margarite; Prehnite
+10,050F2,fold 1,7886,1000,Ca/Fe CO3; Chlorite; Clinochlore; Illite/Muscovite; Margarite; Prehnite; Saponite
+11,05814,fold 1,11104,1000,Iron Oxide Silicate Sulfate; Opal 2
+12,062B6,fold 1,1913,1000,Alunite; Halloysite; Jarosite; Mg Cl salt; Monohydrated sulfate
+13,0634B,fold 0,3514,1000,Clinochlore; Illite/Muscovite; Margarite; Serpentine
+14,064D9,fold 2,15957,1000,Low Ca Pyroxene; Saponite
+15,0750A,fold 2,10648,1000,Alunite; Halloysite; Rosenite
+16,07D87,fold 4,18601,1000,Halloysite; Mg Cl salt; Rosenite
+17,07E26,fold 3,19353,1000,CO2 Ice; H2O Ice
+18,081CF,fold 2,404,1000,Ca/Fe CO3; Illite/Muscovite; Margarite
+19,08565,fold 3,637,1000,Alunite; Halloysite; Monohydrated sulfate; Rosenite
+20,0863E,fold 0,1920,1000,Jarosite; Montmorillonite; Nontronite
+21,08F68,HM4 holdout,7439,1000,Ca/Fe CO3; Clinochlore; Illite/Muscovite; Margarite; Saponite
+22,09312,fold 2,21618,1000,Analcime; Opal 1
+23,09326,fold 0,33413,1000,Bassanite; Montmorillonite; Nontronite
+24,093BE,fold 4,8481,1000,MgCO3; Neutral; Opal 2; Saponite
+25,096BF,fold 3,40,1000,Akaganeite
+26,096FE,fold 2,7896,1000,Jarosite; Nontronite
+27,09786,fold 4,1945,1000,Analcime; Chlorite; High Ca Pyroxene; Neutral; Prehnite
+28,097E2,fold 0,11347,1000,Kaolinite; MgCO3; Neutral; Olivine Fayalite; Opal 1; Saponite
+29,0987B,fold 1,1333,1000,Alunite
+30,098B2,fold 3,5478,1000,Ferric Hydroxysulfate; Monohydrated sulfate
+31,09971,fold 0,15364,1000,Analcime; Jarosite; Kaolinite; Low Ca Pyroxene; Saponite
+32,0A053,fold 1,6485,1000,Jarosite; Saponite
+33,0A09C,fold 3,4195,1000,Beidellite; MgCO3; Neutral; Saponite
+34,0A2C2,fold 2,12136,1000,Jarosite; Montmorillonite; Nontronite
+35,0A425,fold 3,3360,1000,Beidellite; Jarosite; Montmorillonite; Nontronite
+36,0A4FC,fold 1,5277,1000,Jarosite; Olivine Forsterite; Saponite
+37,0A546,fold 1,42566,1000,Ca/Fe CO3; Chlorite; Illite/Muscovite; Margarite; Neutral
+38,0A91C,fold 3,14416,1000,Jarosite; Monohydrated sulfate
+39,0AA03,fold 2,3919,1000,Beidellite; MgCO3; Saponite
+40,0AA7D,fold 4,10694,1000,Alunite; Jarosite; Nontronite
+41,0AB81,fold 0,24647,1000,Chloride; Saponite
+42,0AD3D,fold 0,741,1000,Jarosite; Monohydrated sulfate
+43,0B252,fold 3,7785,1000,Alunite; Halloysite; Neutral
+44,0B385,fold 2,4339,1000,Hematite; Monohydrated sulfate; Neutral
+45,0B868,fold 1,281,1000,High Ca Pyroxene; Neutral; Prehnite
+46,0B8C2,fold 4,17683,1000,Jarosite; MgCO3; Neutral
+47,0BABA,fold 1,509,1000,Artifact
+48,0C26C,fold 4,771,1000,Olivine Fayalite
+49,0C467,fold 4,2651,1000,Alunite; Montmorillonite; Neutral; Nontronite
+50,0CA5C,fold 2,29937,1000,Gypsum
+51,0CBAC,fold 3,1182,1000,Analcime; Neutral; Opal 2
+52,0CBE5,fold 4,2176,1000,Epidote; Neutral; Saponite
+53,0CC44,fold 4,11702,1000,Alunite; Halloysite; Neutral
+54,1187B,fold 4,6437,1000,Alunite; Halloysite
+55,1212A,fold 1,3805,1000,Mg Cl salt; Rosenite
+56,12C19,fold 3,8846,1000,Halloysite; Mg Cl salt; Rosenite
+57,12E09,fold 1,349,1000,Alunite
+58,137C2,fold 3,133,1000,Alunite; Neutral
+59,13D1F,fold 0,16754,1000,Alunite; Halloysite; Mg Cl salt
+60,13EEF,fold 4,2589,1000,Alunite; Halloysite; Neutral; Rosenite
+61,13F5B,fold 2,7606,1000,Jarosite; Monohydrated sulfate
+62,14703,fold 3,3448,1000,Ca/Fe CO3; Chlorite
+63,167FA,fold 3,2764,1000,Alunite; Halloysite; Mg Cl salt; Neutral; Rosenite
+64,173F4,fold 3,2003,1000,Montmorillonite; Neutral; Nontronite
+65,19538,HM4 holdout,9915,1000,Akaganeite; MgCO3; Saponite
+66,19AA0,fold 2,837,1000,Montmorillonite; Neutral; Nontronite
+67,19DAA,fold 2,1566,1000,Akaganeite; MgCO3; Neutral; Saponite
+68,20AE1,fold 1,4020,1000,Mg Cl salt; Monohydrated sulfate; Neutral
+69,20BF9,HM4 holdout,1177,1000,Jarosite; Montmorillonite; Nontronite
+70,21B59,fold 2,1237,1000,Alunite; Halloysite; Neutral
+71,21C5A,fold 1,20682,1000,Kaolinite; Low Ca Pyroxene; Saponite
+72,21D02,fold 4,1623,1000,Alunite; Jarosite; Montmorillonite; Nontronite
+73,36F60,fold 4,2590,1000,Kaolinite
+74,3703F,fold 0,2218,1000,Kaolinite
+75,09036,fold 0,1199,1000,Ca/Fe CO3; Illite/Muscovite; Prehnite
+76,0B438,fold 3,24317,1000,MgCO3; Olivine Fayalite; Saponite
+77,0BAD4,fold 3,53,1000,Olivine Forsterite

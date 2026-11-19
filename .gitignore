@@ -1,0 +1,18 @@
+# data and model files (not tracked)
+*.npy
+*.npz.tmp
+*.mat
+*.pt
+*.pth
+*.ckpt
+data/
+checkpoints/
+kaggle_working/
+
+# system and editor files
+.DS_Store
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+.venv/
+.env

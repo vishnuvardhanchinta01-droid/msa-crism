@@ -1,0 +1,17 @@
+{
+ "n": 114215,
+ "classes_present": 23,
+ "scorable_classes": 3,
+ "accuracy": 0.15304469640590115,
+ "macro_f1_scorable": 0.2151479842149403,
+ "macro_f1_all_present": 0.028062780549774822,
+ "weighted_f1": 0.05530594892212479,
+ "n_train": 18462,
+ "scenes": [
+  7,
+  38
+ ],
+ "train_classes": 5,
+ "unit": "B_probe|E0|scn2|d0|f1",
+ "minutes": 0.0632717212041219
+}

@@ -1,0 +1,7 @@
+torch>=2.0
+numpy
+pandas
+scipy
+scikit-learn
+matplotlib
+crism_ml @ git+https://github.com/Banus/crism_ml.git

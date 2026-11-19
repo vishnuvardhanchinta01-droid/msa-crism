@@ -1,0 +1,36 @@
+{
+  "status": "COMPLETE",
+  "selected_schedule": {
+    "name": "teacher050_replay010",
+    "kd_weight": 0.5,
+    "reconstruction_weight": 0.1
+  },
+  "primary_metric": "outer held-out-scene macro-F1 over fold-scorable classes",
+  "n_runs_per_branch": 15,
+  "mean_teacher_guided_mae_macro_f1": 0.6339406690292274,
+  "mean_teacher_guided_mae_weighted_f1": 0.7989042948890501,
+  "development_macro_target": 0.6350457728956023,
+  "development_weighted_target": 0.8185081734169024,
+  "beats_both_supervised_controls_macro": false,
+  "beats_both_supervised_controls_weighted": false,
+  "does_not_degrade_original_mae_macro": true,
+  "does_not_degrade_original_mae_weighted": false,
+  "preserves_masked_reconstruction": true,
+  "paired_comparisons": {
+    "mae_no_teacher": {
+      "mean_macro_f1_delta": 0.014710309547069141,
+      "macro_f1_wins": 10,
+      "required_wins": 9,
+      "passes": true
+    },
+    "random_teacher": {
+      "mean_macro_f1_delta": 0.008658941063126221,
+      "macro_f1_wins": 10,
+      "required_wins": 9,
+      "passes": true
+    }
+  },
+  "hm4_used": false,
+  "approved_for_hm4_final_evaluation": false,
+  "next_action": "Keep HM4 sealed; revise teacher guidance or student adaptation"
+}

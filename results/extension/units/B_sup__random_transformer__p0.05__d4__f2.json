@@ -1,0 +1,15 @@
+{
+ "n": 124035,
+ "classes_present": 20,
+ "scorable_classes": 19,
+ "accuracy": 0.7987906639255049,
+ "macro_f1_scorable": 0.6094723317140277,
+ "macro_f1_all_present": 0.5789987151283263,
+ "weighted_f1": 0.836552329508434,
+ "n_train": 19308,
+ "n_val": 3197,
+ "best_epoch": 27,
+ "best_val": 0.7697339511285547,
+ "unit": "B_sup|random_transformer|p0.05|d4|f2",
+ "minutes": 0.6937484542528788
+}
